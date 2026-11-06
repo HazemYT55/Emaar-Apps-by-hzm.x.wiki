@@ -1,0 +1,21 @@
+==================
+Frequently Asked Questions
+==================
+
+Here are the answers to some common questions about Emaar Tasks.
+
+Why is my screen stuck on "Loading..."?
+---------------------------------------
+This usually happens if the browser's cache is holding onto an old version of the code, or if the internet connection is unstable. 
+Try pressing **Ctrl + Shift + R** to do a hard refresh.
+
+Can an Engineer see other Engineers' tasks?
+-------------------------------------------
+No. The system is designed so that when an Engineer logs in, they only see the tasks specifically assigned to them in the `workerIds` array.
+
+How do I change the app theme?
+------------------------------
+Go to the Settings page (الإعدادات) from the sidebar and select between Light (Emaar Blue), Dark Mode, or Desert Gold.
+
+Back to Home
+============
