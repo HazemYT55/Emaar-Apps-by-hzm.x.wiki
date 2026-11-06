@@ -1,0 +1,17 @@
+=head1 🐪 Perl Documentation (Pod)
+
+This is an example of Plain Old Documentation (Pod), which is the standard format for documenting Perl code.
+
+=head2 Features
+=over 4
+
+=item * Widely used in the 1990s and 2000s.
+
+=item * Very simple to write.
+
+=item * Supported by GitHub Wiki for historical reasons.
+
+=back
+
+=head2 Conclusion
+While Emaar Tasks is built with JavaScript, GitHub supports this format for older projects.
