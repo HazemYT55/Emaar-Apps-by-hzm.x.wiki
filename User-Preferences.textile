@@ -1,0 +1,34 @@
+h1. User Preferences and Themes
+
+The shared settings script applies interface preferences in the browser. These preferences are stored in localStorage rather than in the Firestore user document.
+
+h2. Themes
+
+* Emaar Blue — the default theme.
+* Dark Mode — a dark navy interface with blue accents.
+* Desert Gold — a warm brown and gold palette.
+
+h2. Language and direction
+
+The language preference supports Arabic and English document language/direction settings. Arabic uses lang=ar and dir=rtl; English uses lang=en and dir=ltr. The page reloads after changing the language.
+
+h2. Font size
+
+The font-size controls provide 14px, 16px, and 18px options. The selected value is applied through the --font-size-base CSS custom property.
+
+h2. Storage keys
+
+* emaar_theme — selected theme.
+* emaar_lang — selected language.
+* emaar_font — selected base font size.
+
+h2. Worker settings distinction
+
+The current worker_settings.html page contains a worker profile editing form rather than the theme/language/font controls found in the administrator settings.html page. Treat these as separate current implementations.
+
+h2. Source files
+
+* @Emaar Tasks/settings.js@
+* @Emaar Tasks/settings.html@
+* @Emaar Tasks/worker_settings.html@
+* @Emaar Tasks/style.css@
