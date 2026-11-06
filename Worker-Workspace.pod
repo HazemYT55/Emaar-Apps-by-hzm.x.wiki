@@ -1,0 +1,63 @@
+=head1 NAME
+
+Worker Workspace
+
+=head1 DESCRIPTION
+
+The repository contains worker-facing pages for assigned tasks, a worker Kanban board, and a personal profile.
+
+=head1 MY TASKS DASHBOARD
+
+=over 4
+
+worker_dashboard.html displays pending and in-progress tasks for the worker selected by its current lookup logic. A worker can start a pending task, which changes its status to in_progress, or finish an in-progress task, which changes its status to review.
+
+=back
+
+=head1 WORKER KANBAN BOARD
+
+=over 4
+
+worker_board.html reads the signed-in user's Firestore document and expects a workerId field. It includes tasks where that ID appears in workerIds, in the legacy workerId field, or as reviewerId. Dragging a task to a different column updates its status.
+
+=back
+
+=head1 WORKER PROFILE
+
+=over 4
+
+worker_profile.html loads the worker record linked by users.workerId. The worker can edit their name and phone number. Saving updates the worker document and the user's display name field.
+
+=back
+
+=head1 IMPLEMENTATION NOTE
+
+=over 4
+
+The current worker_dashboard.html contains a hard-coded worker-name lookup and a fallback worker ID. This differs from worker_board.html and worker_profile.html, which use the authenticated user's workerId link. Review and unify this behavior before relying on the dashboard for multiple worker accounts.
+
+=back
+
+=head1 SOURCE FILES
+
+=over 4
+
+=item *
+
+C<Emaar Tasks/worker_dashboard.html>
+
+=item *
+
+C<Emaar Tasks/worker_board.html>
+
+=item *
+
+C<Emaar Tasks/worker_profile.html>
+
+=item *
+
+C<Emaar Tasks/worker_settings.html>
+
+=back
+
+=cut
