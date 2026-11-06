@@ -1,0 +1,8 @@
+* 📜 Legacy Formats
+  This page exists to demonstrate that the GitHub Wiki supports older text markup languages.
+
+** Org-mode
+   Org-mode is originally from the Emacs text editor. It is great for note-taking and task management in plain text.
+
+** Why use them?
+   While Markdown is the modern standard, knowing that older systems used these formats helps when maintaining legacy documentation.
