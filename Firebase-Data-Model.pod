@@ -1,0 +1,71 @@
+=head1 NAME
+
+Firebase Data Model
+
+=head1 DESCRIPTION
+
+The application uses Cloud Firestore collections for users, workers, tasks, and projects. The shared Saves module provides CRUD helpers for workers, tasks, and projects.
+
+=head1 USERS COLLECTION
+
+=over 4
+
+User documents are keyed by the Firebase Authentication UID. Fields written by the inspected authentication and profile flows include name, email, role, createdAt, and, for email/password worker registration, workerId.
+
+=back
+
+=head1 WORKERS COLLECTION
+
+=over 4
+
+Worker documents are created with fields such as name, role, phone, createdAt, and order. Their Firestore document IDs are used in task workerIds arrays and in users.workerId account links.
+
+=back
+
+=head1 TASKS COLLECTION
+
+=over 4
+
+Task documents include title, description, workerIds, reviewerId, projectId, location, mapLink, dueDate, image, status, and createdAt. The board and list pages may also write boardOrder and listOrder to preserve manual ordering.
+
+=back
+
+=head1 PROJECTS COLLECTION
+
+=over 4
+
+Project documents currently store name and createdAt. Task documents refer to projects through projectId.
+
+=back
+
+=head1 SHARED DATA ACCESS
+
+=over 4
+
+Emaar Tasks/saves.js exports a Saves object with methods to read, create, update, and delete worker and task documents, plus methods to read, create, and delete project documents. It uses the Firebase Web SDK and Firestore.
+
+=back
+
+=head1 SOURCE FILES
+
+=over 4
+
+=item *
+
+C<Emaar Tasks/saves.js>
+
+=item *
+
+C<Emaar Tasks/firebase-config.js>
+
+=item *
+
+C<Emaar Tasks/tasks.js>
+
+=item *
+
+C<Emaar Tasks/projects.html>
+
+=back
+
+=cut
