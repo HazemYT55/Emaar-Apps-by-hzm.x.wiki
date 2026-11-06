@@ -1,0 +1,12 @@
+= Changelog =
+
+== Version 1.2 (Current) ==
+* '''Security:''' Locked down Firestore rules.
+* '''Terminology:''' Replaced "Worker" with "Engineer".
+* '''Workflow:''' Added Start/Finish buttons for Engineers.
+
+== Version 1.0 (Initial Release) ==
+* Initial launch of Emaar Tasks.
+* Admin Dashboard, Kanban Board, Smart Reports.
+
+[[Home | Back to Home]]
