@@ -1,0 +1,27 @@
+= Task Details, Photos, and Map Links
+
+Task records can contain descriptive information, worker assignments, scheduling details, project references, a map URL, and an optional site image.
+
+== Task fields
+
+* title and description — the task name and explanatory text.
+* workerIds — an ordered array of worker document IDs used to display the worker chain.
+* reviewerId — an optional worker document ID selected as reviewer.
+* projectId — an optional project document ID.
+* location and mapLink — a location label and an optional external map URL.
+* dueDate and status — the due date and current workflow state.
+* image and createdAt — optional image data and the creation timestamp.
+
+== Photo processing
+
+When an image is selected during task creation, the browser reads it, draws it to a canvas, scales its width to a maximum of 800 pixels, and exports it as JPEG at quality 0.6. The resulting data URL is stored in the task's image field. The code performs this processing in the browser.
+
+== Map links
+
+The task form accepts a URL for a Google Maps link. When a task has a mapLink value, the task list renders a link that opens the supplied destination in a new browser tab. The location text and map URL are separate fields.
+
+== Source files
+
+* <tt>Emaar Tasks/tasks.html</tt>
+* <tt>Emaar Tasks/tasks.js</tt>
+* <tt>Emaar Tasks/board.html</tt>
