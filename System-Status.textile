@@ -1,0 +1,24 @@
+h1. System Status and Diagnostics
+
+The system-status page provides a basic authenticated check of application data access and displays record counts and the application version.
+
+h2. Connection check
+
+After a signed-in user is detected, system_status.html calls the shared Saves methods to load workers and tasks. If those calls complete, the page displays an online state and the number of worker and task records. If an error is thrown, it displays an offline state.
+
+h2. Displayed information
+
+* Firebase data-access status.
+* Total worker records returned by the query.
+* Total task records returned by the query.
+* The version label shown in the page: v1.2 (Stable Build).
+* The local time at which the check was performed.
+
+h2. Monitoring limitation
+
+The inspected implementation performs the check when the authenticated page loads. It does not implement a continuous uptime monitor, scheduled health check, or external alerting service.
+
+h2. Source files
+
+* @Emaar Tasks/system_status.html@
+* @Emaar Tasks/saves.js@
