@@ -1,0 +1,28 @@
+#+TITLE: Project Folders and Project Views
+#+OPTIONS: toc:2
+
+* Overview
+Projects are represented by documents in the Firestore projects collection. The project page presents them as folders and connects each folder to a project-filtered task board.
+
+* Project records
+
+The current project creation flow stores a project name and a createdAt timestamp. The project page loads project documents and counts tasks whose projectId matches each project document ID.
+
+* Opening a project
+
+Selecting a project folder opens board.html with the project's document ID in the projectId URL parameter. The board then filters its task list by that projectId and loads the project name for the board heading.
+
+* Deleting a project
+
+The confirmation message and delete handler state that deleting a project removes the project folder document only. Existing task documents are not deleted by this action. Those tasks remain in the tasks collection, although their projectId may refer to a project that no longer exists.
+
+* Reporting distinction
+
+The current report page populates its filter from distinct task location values and filters tasks by location. This differs from the project-folder board, which filters by projectId. Do not assume the report dropdown is currently using the projects collection.
+
+* Source files
+
+- =Emaar Tasks/projects.html=
+- =Emaar Tasks/board.html=
+- =Emaar Tasks/report.html=
+- =Emaar Tasks/saves.js=
