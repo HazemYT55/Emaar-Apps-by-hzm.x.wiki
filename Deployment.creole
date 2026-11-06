@@ -1,0 +1,14 @@
+= Deployment =
+
+Emaar Tasks is deployed on three platforms:
+
+== GitHub Pages ==
+== Firebase Hosting ==
+== Cloudflare Workers ==
+
+All environments are connected to the same Firebase database.
+
+== Important ==
+Make sure to add each domain to **Firebase Authorized Domains**.
+
+[[Home | Back to Home]]
