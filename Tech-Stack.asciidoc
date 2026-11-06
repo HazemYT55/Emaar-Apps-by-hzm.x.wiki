@@ -1,0 +1,25 @@
+= 🛠️ Tech Stack
+:author: Hazem
+
+This page details the technologies used to build the Emaar Tasks application.
+
+== Frontend
+The application is built using pure web technologies:
+* *HTML5* for structure.
+* *CSS3* for custom styling, responsive design, and dynamic themes.
+* *Vanilla JavaScript (ES6 Modules)* for all logic.
+
+== Backend & Database
+The backend relies entirely on Google Firebase:
+* **Firebase Authentication** (Email/Password, Google, GitHub).
+* **Firestore Database** for real-time NoSQL data storage.
+
+== Libraries & APIs
+* **PptxGenJS** for generating PowerPoint files.
+* **SheetJS** for generating Excel files.
+* **jsPDF** for generating PDF files.
+* **Phosphor Icons** for professional UI icons.
+
+'''
+Back to Home
+'''
